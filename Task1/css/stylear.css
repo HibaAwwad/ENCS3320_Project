@@ -1,0 +1,109 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    direction: rtl;
+}
+header {
+    padding: 20px;
+    text-align: center;
+}
+
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+header nav a:hover {
+    color: #ff0026;
+}
+h1 {
+    color:blue;
+    text-align: center;
+}
+
+/* Sections */
+.section {
+    margin: 45px;
+}
+
+/* Links */
+.links a {
+    display: block;
+    margin: 5px 0;
+    text-decoration: none;
+    color: rgb(84, 49, 122);
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 20px auto;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #282525;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 14px;
+    word-wrap: break-word;
+}
+
+
+#team-table img, #desc-table img {
+    width: 120px;
+    height: auto;
+}
+
+.network-topic {
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.topic-img {
+    float: right;
+    width: 400px;
+    margin-left: 15px;
+}
+
+.lists {
+    overflow: hidden;
+}
+input[type="text"], input[type="password"], input[type="email"], textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 50%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #29517a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #29517a;
+}
+label {
+    display: block;
+    text-align: center;
+    margin: 5px 0;
+    font-size: 16px;
+    font-weight: bold;
+}
